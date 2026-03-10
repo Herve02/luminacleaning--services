@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Lumina Kigali — Professional Cleaning Services</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Fraunces:opsz,ital,wght@9..144,0,300;9..144,0,700;9..144,1,700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="cur-dot" id="cd"></div>
+<div class="cur-ring" id="cr"></div>
+
+<!-- ══ LIGHTBOX ════════════════════════════════ -->
+<div class="lb" id="lb">
+  <button class="lb-x" onclick="lbClose()"><i class="fas fa-times"></i></button>
+  <div class="lb-stage">
+    <button class="lb-arr prev" onclick="lbMove(-1)"><i class="fas fa-chevron-left"></i></button>
+    <img id="lbImg" src="" alt=""/>
+    <span class="lb-tag" id="lbTag"></span>
+    <button class="lb-arr next" onclick="lbMove(1)"><i class="fas fa-chevron-right"></i></button>
+  </div>
+  <div class="lb-meta">
+    <div class="lb-info">
+      <div class="lb-cap" id="lbCap"></div>
+      <div class="lb-counter" id="lbCounter"></div>
+    </div>
+    <div class="lb-strip" id="lbStrip"></div>
+  </div>
+</div>
+
+<a class="wa-float" href="https://wa.me/250785234933?text=Hello%20Lumina%20Kigali!" target="_blank"><i class="fab fa-whatsapp"></i></a>
+
+<div class="mob-nav" id="mobNav">
+  <button class="mob-x" onclick="closeMob()"><i class="fas fa-times"></i></button>
+  <a href="#about"    onclick="closeMob()">About</a>
+  <a href="#services" onclick="closeMob()">Services</a>
+  <a href="#gallery"  onclick="closeMob()">Gallery</a>
+  <a href="#pricing"  onclick="closeMob()">Pricing</a>
+  <a href="#contact"  onclick="closeMob()">Contact</a>
+</div>
+
+<!-- ══ NAV ════════════════════════════════════ -->
+<nav>
+  <a href="#" class="n-logo">
+    <div class="n-logo-box"><i class="fas fa-spray-can-sparkles"></i></div>
+    <span class="n-name">Clean<em>Pro</em> Kigali</span>
+  </a>
+  <ul class="n-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="n-right">
+    <a class="n-call" href="tel:+250785234933">+250785234933</a>
+    <a class="n-book" href="https://wa.me/250785234933?text=Hello!%20I%27d%20like%20to%20book%20a%20cleaning." target="_blank"><i class="fab fa-whatsapp"></i> Book Now</a>
+    <div class="hbg" onclick="document.getElementById('mobNav').classList.add('open')"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+
+<!-- ══ HERO ═══════════════════════════════════ -->
+<section class="hero" id="home">
+  <div class="hero-mesh"></div>
+  <div class="hero-dots"></div>
+  <div class="hero-inner">
+    <div>
+      <div class="hero-pill"><i class="fas fa-award"></i> Kigali's Most Trusted Cleaners</div>
+      <h1>We Make Your Space<br><strong>Shine Perfectly.</strong></h1>
+      <p class="hero-sub">Professional home and office cleaning by vetted, trained staff using eco-friendly products. Book via WhatsApp in 60 seconds — confirmed within the hour.</p>
+      <div class="hero-btns">
+        <a class="btn-teal" href="https://wa.me/250785234933?text=Hello%20Lumina!%20I%27d%20like%20to%20book%20a%20cleaning." target="_blank"><i class="fab fa-whatsapp"></i> Book a Cleaning</a>
+        <a class="btn-ghost" href="#services">Explore Services</a>
+      </div>
+      <div class="hero-trust">
+        <div class="htrust"><i class="fas fa-user-shield"></i> Vetted &amp; Insured</div>
+        <div class="htrust"><i class="fas fa-leaf"></i> Eco Products</div>
+        <div class="htrust"><i class="fas fa-rotate-left"></i> Satisfaction Guarantee</div>
+        <div class="htrust"><i class="fas fa-bolt"></i> Same-Day Available</div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-img"><img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=900&q=85" alt="Lumina team at work"/></div>
+      <div class="fcard fc1"><div class="fc-ico tl"><i class="fas fa-users"></i></div><div><div class="fc-big">500<span style="color:var(--teal);font-size:1rem">+</span></div><div class="fc-sm">Happy Clients</div></div></div>
+      <div class="fcard fc2"><div class="fc-ico gd"><i class="fas fa-star"></i></div><div><div class="fc-big">4.9<span style="color:var(--gold);font-size:1rem">★</span></div><div class="fc-sm">Average Rating</div></div></div>
+    </div>
+  </div>
+  <svg class="hero-wave" viewBox="0 0 1440 60" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style="height:60px"><path d="M0,60 C360,0 1080,60 1440,20 L1440,60 Z" fill="#ffffff"/></svg>
+</section>
+
+<!-- ══ MARQUEE ══════════════════════════════ -->
+<div class="mq">
+  <div class="mq-track">
+    <span class="mq-item">Home Cleaning</span><span class="mq-item">Office Cleaning</span><span class="mq-item">Deep Cleaning</span><span class="mq-item">Move-In/Out</span><span class="mq-item">Post-Construction</span><span class="mq-item">Carpet &amp; Sofa</span><span class="mq-item">Window Cleaning</span><span class="mq-item">Eco Products</span><span class="mq-item">Same-Day Booking</span>
+    <span class="mq-item">Home Cleaning</span><span class="mq-item">Office Cleaning</span><span class="mq-item">Deep Cleaning</span><span class="mq-item">Move-In/Out</span><span class="mq-item">Post-Construction</span><span class="mq-item">Carpet &amp; Sofa</span><span class="mq-item">Window Cleaning</span><span class="mq-item">Eco Products</span><span class="mq-item">Same-Day Booking</span>
+  </div>
+</div>
+
+<!-- ══ ABOUT ═══════════════════════════════ -->
+<section class="sec" id="about">
+  <div class="sec-inner">
+    <div class="about-grid">
+      <div class="about-mosaic rv">
+        <div class="am-wrap">
+          <div class="am-main"><img src="https://i.pinimg.com/1200x/41/df/1d/41df1d25cd9d6b931b40af70c6f863b3.jpg" alt="Our team"/></div>
+          <div class="am-sm"><img src="https://images.unsplash.com/photo-1585421514284-efb74c2b69ba?w=500&q=80" alt="Eco products"/></div>
+          <div class="am-sm"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=500&q=80" alt="Clean home"/></div>
+        </div>
+        <div class="am-badge"><i class="fas fa-award"></i> 5+ Years Serving Kigali</div>
+      </div>
+      <div>
+        <div class="eyebrow">Who We Are</div>
+        <h2 class="sec-title">Clean spaces.<br><strong>Happier lives.</strong></h2>
+        <p class="sec-sub">Founded in Kigali with a mission to raise professional cleaning standards. Every cleaner is background-checked, trained and arrives with full eco-certified supplies.</p>
+        <div class="about-points">
+          <div class="ap rv"><div class="ap-ico"><i class="fas fa-user-check"></i></div><div><h4>Background-Checked Team</h4><p>Every cleaner is vetted, trained and insured before their first assignment.</p></div></div>
+          <div class="ap rv"><div class="ap-ico"><i class="fas fa-leaf"></i></div><div><h4>Eco-Friendly Products</h4><p>Safe for children, pets and surfaces — effective on every type of dirt.</p></div></div>
+          <div class="ap rv"><div class="ap-ico"><i class="fas fa-rotate-left"></i></div><div><h4>Satisfaction Guarantee</h4><p>Not 100% happy? We return and re-clean at no extra cost within 24 hours.</p></div></div>
+          <div class="ap rv"><div class="ap-ico"><i class="fas fa-bolt"></i></div><div><h4>Same-Day Service</h4><p>Book before 10AM and we can often arrive the same afternoon.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SERVICES ═════════════════════════════ -->
+<section class="sec srv-bg" id="services">
+  <div class="sec-inner">
+    <div class="eyebrow">What We Offer</div>
+    <h2 class="sec-title" style="color:#fff">Our Cleaning <strong style="color:var(--teal)">Services</strong></h2>
+    <p class="sec-sub">Tap <strong style="color:var(--teal)">Book</strong> on any service — your details open pre-filled in WhatsApp and we confirm within 1 hour.</p>
+    <div class="srv-grid">
+
+      <div class="scard rv">
+        <div class="scard-num">01</div>
+        <div class="scard-ico"><i class="fas fa-house"></i></div>
+        <h3>Home Regular Clean</h3>
+        <p>Weekly or bi-weekly cleaning of all living areas, bedrooms, bathrooms and kitchen. Dusting, vacuuming, mopping and surface sanitising throughout.</p>
+        <div class="stags"><span class="stag">Dusting</span><span class="stag">Vacuuming</span><span class="stag">Mopping</span><span class="stag">Bathrooms</span><span class="stag">Kitchen</span></div>
+        <div class="scard-foot">
+          <div class="scard-price">From RWF 15,000<small>per session</small></div>
+          <button class="btn-wa-sm" onclick="bookSvc('Home Regular Clean','From RWF 15,000','Weekly or bi-weekly clean of all rooms')"><i class="fab fa-whatsapp"></i> Book</button>
+        </div>
+      </div>
+
+      <div class="scard rv">
+        <div class="scard-num">02</div>
+        <div class="scard-ico"><i class="fas fa-broom"></i></div>
+        <h3>Deep Cleaning</h3>
+        <p>Top-to-bottom scrub covering areas missed in regular cleans — inside appliances, behind furniture, grout scrubbing, oven and extractor fan.</p>
+        <div class="stags"><span class="stag">Inside Appliances</span><span class="stag">Grout Scrub</span><span class="stag">Behind Furniture</span><span class="stag">Oven</span></div>
+        <div class="scard-foot">
+          <div class="scard-price">From RWF 35,000<small>per session</small></div>
+          <button class="btn-wa-sm" onclick="bookSvc('Deep Cleaning','From RWF 35,000','Full top-to-bottom deep clean')"><i class="fab fa-whatsapp"></i> Book</button>
+        </div>
+      </div>
+
+      <div class="scard rv">
+        <div class="scard-num">03</div>
+        <div class="scard-ico"><i class="fas fa-building"></i></div>
+        <h3>Office Cleaning</h3>
+        <p>Daily, weekly or after-hours commercial cleaning for offices, reception areas, meeting rooms and kitchenettes. Discreet and professional.</p>
+        <div class="stags"><span class="stag">Desks</span><span class="stag">Toilets</span><span class="stag">Kitchenette</span><span class="stag">Rubbish</span><span class="stag">Glass</span></div>
+        <div class="scard-foot">
+          <div class="scard-price">From RWF 25,000<small>per session</small></div>
+          <button class="btn-wa-sm" onclick="bookSvc('Office Cleaning','From RWF 25,000','Commercial office cleaning service')"><i class="fab fa-whatsapp"></i> Book</button>
+        </div>
+      </div>
+
+      <div class="scard rv">
+        <div class="scard-num">04</div>
+        <div class="scard-ico"><i class="fas fa-door-open"></i></div>
+        <h3>Move-In / Move-Out</h3>
+        <p>Full preparation of a property for new occupants or handing back to a landlord. Includes inside cupboards, windows and all appliances.</p>
+        <div class="stags"><span class="stag">Inside Cupboards</span><span class="stag">Windows</span><span class="stag">Appliances</span><span class="stag">Walls</span></div>
+        <div class="scard-foot">
+          <div class="scard-price">From RWF 45,000<small>per clean</small></div>
+          <button class="btn-wa-sm" onclick="bookSvc('Move-In / Move-Out Clean','From RWF 45,000','Full property move clean')"><i class="fab fa-whatsapp"></i> Book</button>
+        </div>
+      </div>
+
+      <div class="scard rv">
+        <div class="scard-num">05</div>
+        <div class="scard-ico"><i class="fas fa-hard-hat"></i></div>
+        <h3>Post-Construction</h3>
+        <p>Specialist dust removal, paint spot cleaning and debris clearance after renovation. We restore your space from building site to beautiful home.</p>
+        <div class="stags"><span class="stag">Dust Removal</span><span class="stag">Paint Spots</span><span class="stag">Debris</span><span class="stag">Windows</span></div>
+        <div class="scard-foot">
+          <div class="scard-price">From RWF 60,000<small>per job</small></div>
+          <button class="btn-wa-sm" onclick="bookSvc('Post-Construction Cleaning','From RWF 60,000','After-renovation specialist clean')"><i class="fab fa-whatsapp"></i> Book</button>
+        </div>
+      </div>
+
+      <div class="scard rv">
+        <div class="scard-num">06</div>
+        <div class="scard-ico"><i class="fas fa-couch"></i></div>
+        <h3>Carpet &amp; Sofa Cleaning</h3>
+        <p>Steam or dry extraction cleaning of carpets, rugs and upholstered sofas. Removes stains, allergens and odours, leaving fabrics fresh and clean.</p>
+        <div class="stags"><span class="stag">Steam Clean</span><span class="stag">Stain Removal</span><span class="stag">Deodorising</span><span class="stag">Rugs</span></div>
+        <div class="scard-foot">
+          <div class="scard-price">From RWF 20,000<small>per item</small></div>
+          <button class="btn-wa-sm" onclick="bookSvc('Carpet &amp; Sofa Cleaning','From RWF 20,000 per item','Steam/dry extraction cleaning')"><i class="fab fa-whatsapp"></i> Book</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ GALLERY ══════════════════════════════ -->
+<section class="gal-sec" id="gallery">
+  <div class="sec-inner">
+    <div class="gal-head">
+      <div><div class="eyebrow">See the Difference</div><h2 class="sec-title">Before &amp; <strong>After Results</strong></h2></div>
+      <div class="gal-hint"><i class="fas fa-hand-pointer"></i> Click any image — full screen carousel opens</div>
+    </div>
+
+    <!-- Before / After pairs -->
+    <div class="ba-section-title">Before &amp; After Transformations</div>
+    <div class="ba-pairs">
+      <div>
+        <div class="ba-pair-label">Kitchen Deep Clean</div>
+        <div class="ba-pair" style="margin-top:.5rem">
+          <div class="ba-cell" onclick="lbOpen(0)">
+            <img src="https://images.unsplash.com/photo-1584622781564-1d987f7333c1?w=800&q=80" alt="Kitchen before"/>
+            <span class="ba-tag bf">Before</span>
+            <div class="ba-cap">Greasy kitchen — before</div>
+            <div class="ba-ov"><div class="ba-exp"><i class="fas fa-expand-alt"></i></div></div>
+          </div>
+          <div class="ba-cell" onclick="lbOpen(1)">
+            <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&q=80" alt="Kitchen after"/>
+            <span class="ba-tag af">After</span>
+            <div class="ba-cap">Spotless kitchen — after</div>
+            <div class="ba-ov"><div class="ba-exp"><i class="fas fa-expand-alt"></i></div></div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="ba-pair-label">Bathroom Restoration</div>
+        <div class="ba-pair" style="margin-top:.5rem">
+          <div class="ba-cell" onclick="lbOpen(2)">
+            <img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=800&q=80" alt="Bathroom before"/>
+            <span class="ba-tag bf">Before</span>
+            <div class="ba-cap">Bathroom — before</div>
+            <div class="ba-ov"><div class="ba-exp"><i class="fas fa-expand-alt"></i></div></div>
+          </div>
+          <div class="ba-cell" onclick="lbOpen(3)">
+            <img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=800&q=80" alt="Bathroom after"/>
+            <span class="ba-tag af">After</span>
+            <div class="ba-cap">Bathroom — after</div>
+            <div class="ba-ov"><div class="ba-exp"><i class="fas fa-expand-alt"></i></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- General gallery -->
+    <div class="gal-section-title">Work Gallery</div>
+    <div class="gal-grid">
+      <div class="gal-item" onclick="lbOpen(4)"><img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=900&q=80" alt="Office"/><div class="gal-ov"><i class="fas fa-expand-alt"></i></div></div>
+      <div class="gal-item" onclick="lbOpen(5)"><img src="https://images.unsplash.com/photo-1527515637462-cff94edd56f9?w=500&q=80" alt="Home"/><div class="gal-ov"><i class="fas fa-expand-alt"></i></div></div>
+      <div class="gal-item" onclick="lbOpen(6)"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&q=80" alt="Team"/><div class="gal-ov"><i class="fas fa-expand-alt"></i></div></div>
+      <div class="gal-item" onclick="lbOpen(7)"><img src="https://images.unsplash.com/photo-1585421514284-efb74c2b69ba?w=500&q=80" alt="Products"/><div class="gal-ov"><i class="fas fa-expand-alt"></i></div></div>
+      <div class="gal-item" onclick="lbOpen(8)"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=500&q=80" alt="Living room"/><div class="gal-ov"><i class="fas fa-expand-alt"></i></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ HOW IT WORKS ══════════════════════════ -->
+<section class="sec" id="process">
+  <div class="sec-inner">
+    <div class="eyebrow">Simple Steps</div>
+    <h2 class="sec-title">How It <strong>Works</strong></h2>
+    <div class="steps-grid">
+      <div class="step rv"><div class="step-n">1</div><h4>Book via WhatsApp</h4><p>Send your service, address and preferred date. We confirm within 1 hour.</p></div>
+      <div class="step rv"><div class="step-n">2</div><h4>We Quote &amp; Confirm</h4><p>A clear fixed price based on your space. Zero hidden charges.</p></div>
+      <div class="step rv"><div class="step-n">3</div><h4>Team Arrives</h4><p>Uniformed vetted cleaners arrive on time with all eco equipment included.</p></div>
+      <div class="step rv"><div class="step-n">4</div><h4>Spotless &amp; Done</h4><p>We inspect every room before leaving. Pay by MTN MoMo, Airtel or cash.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ REVIEWS ═══════════════════════════════ -->
+<section class="sec rev-bg">
+  <div class="sec-inner">
+    <div class="eyebrow">Client Reviews</div>
+    <h2 class="sec-title">What Kigali <strong style="color:var(--teal)">Says</strong></h2>
+    <div class="rev-grid">
+      <div class="rcard rv"><div class="r-stars">★★★★★</div><p class="r-text">Lumina transformed my apartment in 3 hours. The kitchen looked completely brand new. Will book every month without hesitation.</p><div class="r-per"><div class="r-av">AM</div><div><div class="r-name">Amina Mukamana</div><div class="r-loc">Homeowner · Kiyovu</div></div></div></div>
+      <div class="rcard rv"><div class="r-stars">★★★★★</div><p class="r-text">We use Lumina for our office every week. Always professional and punctual. The whole team loves coming into a spotless space.</p><div class="r-per"><div class="r-av">JN</div><div><div class="r-name">Jean Ndagijimana</div><div class="r-loc">Office Manager · Nyarugenge</div></div></div></div>
+      <div class="rcard rv"><div class="r-stars">★★★★★</div><p class="r-text">The post-construction clean was immaculate. Completely dust-free after a full renovation — I did not think it was possible. Highly recommended.</p><div class="r-per"><div class="r-av">PK</div><div><div class="r-name">Patrick Kayitare</div><div class="r-loc">Property Developer · Gasabo</div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ PRICING ════════════════════════════════ -->
+<!-- <section class="sec" id="pricing">
+  <div class="sec-inner">
+    <div class="eyebrow">Clear Pricing</div>
+    <h2 class="sec-title">Simple, Honest <strong>Packages</strong></h2>
+    <p class="sec-sub">Pay after the clean via MTN MoMo, Airtel Money or cash. No surprises, ever.</p>
+    <div class="price-grid">
+      <div class="pcard rv">
+        <h3>Basic</h3><p class="pcard-desc">Perfect for regular home upkeep</p>
+        <div class="pcard-amt"><sup>RWF</sup> 15,000<small> /visit</small></div>
+        <div class="pfeat">
+          <div class="pf"><i class="fas fa-check y"></i> Living areas &amp; bedrooms</div>
+          <div class="pf"><i class="fas fa-check y"></i> 1 bathroom</div>
+          <div class="pf"><i class="fas fa-check y"></i> Kitchen surfaces</div>
+          <div class="pf"><i class="fas fa-check y"></i> Vacuuming &amp; mopping</div>
+          <div class="pf"><i class="fas fa-times n"></i> <span class="dim">Deep appliance cleaning</span></div>
+        </div>
+        <button class="btn-pkg btn-pkg-out" onclick="bookSvc('Basic Package','RWF 15,000 per visit','Regular home clean')"><i class="fab fa-whatsapp"></i> Book Basic</button>
+      </div>
+      <div class="pcard hot rv">
+        <div class="pcard-ribbon">Most Popular</div>
+        <h3>Standard</h3><p class="pcard-desc">Full home clean, top to bottom</p>
+        <div class="pcard-amt"><sup>RWF</sup> 30,000<small> /visit</small></div>
+        <div class="pfeat">
+          <div class="pf"><i class="fas fa-check y"></i> All rooms &amp; areas</div>
+          <div class="pf"><i class="fas fa-check y"></i> Up to 2 bathrooms</div>
+          <div class="pf"><i class="fas fa-check y"></i> Kitchen + inside appliances</div>
+          <div class="pf"><i class="fas fa-check y"></i> Vacuuming, mopping &amp; dusting</div>
+          <div class="pf"><i class="fas fa-check y"></i> Eco products included</div>
+        </div>
+        <button class="btn-pkg btn-pkg-fill" onclick="bookSvc('Standard Package','RWF 30,000 per visit','Full home top-to-bottom clean')"><i class="fab fa-whatsapp"></i> Book Standard</button>
+      </div>
+      <div class="pcard rv">
+        <h3>Premium</h3><p class="pcard-desc">Deep clean + specialist services</p>
+        <div class="pcard-amt"><sup>RWF</sup> 55,000<small> /visit</small></div>
+        <div class="pfeat">
+          <div class="pf"><i class="fas fa-check y"></i> Full deep clean</div>
+          <div class="pf"><i class="fas fa-check y"></i> All bathrooms</div>
+          <div class="pf"><i class="fas fa-check y"></i> Inside all appliances &amp; cupboards</div>
+          <div class="pf"><i class="fas fa-check y"></i> Carpet/sofa cleaning included</div>
+          <div class="pf"><i class="fas fa-check y"></i> Window cleaning</div>
+        </div>
+        <button class="btn-pkg btn-pkg-out" onclick="bookSvc('Premium Package','RWF 55,000 per visit','Deep clean + carpet/sofa + windows')"><i class="fab fa-whatsapp"></i> Book Premium</button>
+      </div>
+    </div>
+  </div>
+</section> -->
+
+<!-- ══ CONTACT ════════════════════════════════ -->
+<section class="sec con-bg" id="contact">
+  <div class="sec-inner">
+    <div class="eyebrow">Get in Touch</div>
+    <h2 class="sec-title">Book or <strong>Enquire Today</strong></h2>
+    <div class="contact-grid">
+      <div>
+        <div class="ci-list">
+          <div class="ci-item rv"><div class="ci-ico"><i class="fab fa-whatsapp"></i></div><div><h4>WhatsApp (fastest)</h4><a href="https://wa.me/250785234933" target="_blank">+250785234933</a></div></div>
+          <div class="ci-item rv"><div class="ci-ico"><i class="fas fa-phone"></i></div><div><h4>Phone</h4><p>+250785234933</p></div></div>
+          <div class="ci-item rv"><div class="ci-ico"><i class="fas fa-envelope"></i></div><div><h4>Email</h4><a href="mailto:hello@Luminakigali.rw">hello@Luminakigali.rw</a></div></div>
+          <div class="ci-item rv"><div class="ci-ico"><i class="fas fa-location-dot"></i></div><div><h4>Service Area</h4><p>All of Kigali — Gasabo, Kicukiro &amp; Nyarugenge</p></div></div>
+        </div>
+        <div class="hours-card">
+          <h4><i class="fas fa-clock"></i> Working Hours</h4>
+          <div class="h-row"><span>Monday – Friday</span><span>7:00 AM – 7:00 PM</span></div>
+          <div class="h-row"><span>Saturday</span><span>8:00 AM – 5:00 PM</span></div>
+          <div class="h-row"><span>Sunday</span><span>By appointment</span></div>
+        </div>
+        <div class="map-wrap"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d255282.3!2d30.0588!3d-1.9441!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x19dca4258ed8e797%3A0xf32b36a5411d0bc8!2sKigali!5e0!3m2!1sen!2srw!4v1699000000000" allowfullscreen loading="lazy"></iframe></div>
+      </div>
+      <div class="form-card rv">
+        <h3><i class="fas fa-paper-plane"></i> Send a Message</h3>
+        <div class="fg-2">
+          <div class="fg"><label>Full Name</label><input class="fi" id="fn" type="text" placeholder="Your name"/></div>
+          <div class="fg"><label>WhatsApp Number</label><input class="fi" id="fp" type="tel" placeholder="+250785234933"/></div>
+        </div>
+        <div class="fg"><label>Service Needed</label>
+          <select class="fi" id="fs">
+            <option value="">Select a service…</option>
+            <option>Home Regular Clean</option><option>Deep Cleaning</option>
+            <option>Office Cleaning</option><option>Move-In / Move-Out</option>
+            <option>Post-Construction</option><option>Carpet &amp; Sofa Cleaning</option>
+            <option>Other / Not Sure</option>
+          </select>
+        </div>
+        <div class="fg"><label>Preferred Date &amp; Time</label><input class="fi" id="fd" type="text" placeholder="e.g. Monday 10 Feb, morning"/></div>
+        <div class="fg"><label>Message</label><textarea class="fi" id="fm" placeholder="Tell us about your space, number of rooms, any special requests…"></textarea></div>
+        <button class="btn-submit" onclick="submitForm()"><i class="fab fa-whatsapp" style="font-size:1.05rem"></i> Send via WhatsApp</button>
+        <p class="form-note">Opens WhatsApp with your details pre-filled. We reply within 1 hour, Mon–Sat.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ════════════════════════════════ -->
+<footer>
+  <div class="ft-inner">
+    <div class="ft-top">
+      <div>
+        <div class="ft-brand"><em>Clean</em>Pro Kigali</div>
+        <p class="ft-tagline">Kigali's trusted professional cleaning for homes and offices. Vetted staff, eco products, guaranteed results.</p>
+        <div class="ft-soc">
+          <a class="fsico" href="#"><i class="fab fa-facebook-f"></i></a>
+          <a class="fsico" href="#"><i class="fab fa-instagram"></i></a>
+          <a class="fsico" href="https://wa.me/250785234933" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="ft-col"><h5>Services</h5><a href="#services">Home Cleaning</a><a href="#services">Deep Cleaning</a><a href="#services">Office Cleaning</a><a href="#services">Move-In/Out</a><a href="#services">Post-Construction</a></div>
+      <div class="ft-col"><h5>Company</h5><a href="#about">About Us</a><a href="#gallery">Gallery</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a></div>
+      <div class="ft-col"><h5>Contact</h5><a href="https://wa.me/250785234933" target="_blank">WhatsApp Us</a><a href="tel:+250785234933">+250785234933</a><a href="mailto:hello@Luminakigali.rw">hello@Luminakigali.rw</a></div>
+    </div>
+    <div class="ft-bottom">
+      <div class="ft-copy">© 2025 Lumina Kigali. All rights reserved.</div>
+      <div class="pay-badges"><span class="pay-b">MTN MoMo</span><span class="pay-b">Airtel Money</span><span class="pay-b">Cash</span></div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
